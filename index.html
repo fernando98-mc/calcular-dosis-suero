@@ -2,36 +2,93 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calcular dosis</title>
-    <!-- Font Awesome -->
-    <link href="./assets/css/bootstrap.css" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💉 Calcular dosis 🧪</title>
+  <!-- Font Awesome -->
+  <link href="assets/css/bootstrap.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css">
+
+
+
+  <link href="
+https://cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/css/alertify.min.css
+" rel="stylesheet">
+
+
 </head>
 
 <body>
 
-    <!--Navbar-->
-<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Calculadora de dosis</a>    
-  </div>
-</nav>
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Administrador de suero</a>
+    </div>
+  </nav>
 
-<!--Calculadora-->
+  <!--Calculadora-->
 
-    <button type="button" class="btn btn-success">Success</button>
-    <button type="button" class="btn btn-danger">Danger</button>
-    <button type="button" class="btn btn-warning">Warning</button>
-    <button type="button" class="btn btn-info">Info</button>
+  <br>
+  <div class="container">
+    <h2>Calculadora de Goteo de Suero</h2>
+    <div class="row"></div>
+    <label class="form-label mt-4">Volumen (mL):</label><br>
+    <select class="form-select" id="volumen">
+      <option value="">-- Selecciona la cantidad --</option>
+      <option value="100">100 ml</option>
+      <option value="250">250 ml</option>
+      <option value="500">500 ml</option>
+      <option value="1000">1000 ml</option>
+    </select>
 
-    <div class="container">
 
-      <h1>Hola jeje</h1>
-      <button type="btn btn-success">Calcular</button>
 
+    <div>
+      <label class="form-label mt-4">Factor de goteo (gotas/mL):</label>
+      <input type="number" class="form-control" id="factor" value="20">
     </div>
 
+
+    <label class="form-label mt-4">Tiempo (horas):</label><br>
+    <input class="form-control" type="number" id="tiempo" placeholder="Ingresa las horas"><br><br>
+
+
+
+    <div class="d-grid gap-2">
+      <button class="btn btn-lg btn-primary fs-4" type="button" id="btnCalcular">Calcular</button>
+    </div>
+
+    <div class="">
+
+      <br>
+      <br>
+      <br>
+          <h6>Hola Judith tkm</h6> 
+          <br>
+          <br>
+          <br>
+          <h6>Hola miss tkm</h6>
+    </div>
+
+    <div class="d-grid gap-2">
+      <button class="btn btn-lg btn-outline-danger fs-4" type="button" id="btnLimpiar">Limpiar campos</button>
+    </div>
+  </div>
+
+
+
+
+  </div>
+  <script src="
+https://cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/alertify.min.js
+"></script>
+  <script src="assets/js/script.js"></script>
+
+
+
+
+  </div>
 
 </body>
 
