@@ -4,10 +4,15 @@ button {
 }
 
  #btnLimpiar {
-    position: fixed;
-    bottom: 10px;   /* distancia desde abajo */
-    left: 50%;
-    transform: translateX(-50%);
+        position: fixed;
+    bottom: 20px;      /* distancia desde abajo */
+    right: 20px;       /* distancia desde la derecha */
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 30px;
   }
   h6 {
     color: white;
